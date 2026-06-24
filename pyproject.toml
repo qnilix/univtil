@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "univtil"
+version = "1.0.0"
+dependencies = []
+requires-python = ">=3.10"
+authors = [
+  {name = "Linqa Kiriyama", email = "kiriyamalq@gmail.com"},
+]
+description = "Utility library for academic work — converts RIS and NBIB reference files to BibTeX"
+readme = "README.md"
+license = {file = "LICENSE"}
+keywords = ["bibliography", "bibtex", "ris", "nbib", "pubmed", "academic"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Text Processing",
+  "Topic :: Scientific/Engineering",
+]
+
+[project.urls]
+Homepage = "https://github.com/qnilix/univtil"
+Documentation = "https://univtil.readthedocs.io/"
+Repository = "https://github.com/qnilix/univtil.git"
+"Bug Tracker" = "https://github.com/qnilix/univtil/issues"
+Changelog = "https://github.com/qnilix/univtil/blob/main/CHANGELOG.md"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["univtil*"]
